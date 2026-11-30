@@ -1,4 +1,0 @@
-<form method="POST">
-  <div class="h-captcha" data-sitekey="75fc7b12-824e-4a4a-8b82-1e009bec38ac"></div>
-  <script src="https://js.hcaptcha.com/1/api.js" async defer></script>
-</form>
